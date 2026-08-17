@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ترتيل - رفيقك في رحلة الروح</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Plus Jakarta Sans for body, Noto Serif Arabic for headers -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Arabic:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#a0f5b4",
+                        "on-tertiary-fixed": "#1b1d0e",
+                        "surface-container-high": "#2a2a2a",
+                        "on-error-container": "#ffdad6",
+                        "on-primary": "#00391a",
+                        "on-surface-variant": "#bfc9bd",
+                        "secondary-fixed-dim": "#e9c349",
+                        "background": "#131313",
+                        "on-tertiary-fixed-variant": "#474836",
+                        "secondary": "#e9c349",
+                        "tertiary-fixed-dim": "#c8c8b0",
+                        "on-background": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "on-primary-fixed": "#00210c",
+                        "gold-shimmer": "rgba(212, 175, 55, 0.15)",
+                        "on-error": "#690005",
+                        "surface-dim": "#131313",
+                        "surface": "#131313",
+                        "inverse-surface": "#e5e2e1",
+                        "on-secondary-fixed-variant": "#574500",
+                        "tertiary-container": "#565845",
+                        "inverse-on-surface": "#313030",
+                        "surface-tint": "#85d99a",
+                        "outline-variant": "#3f4940",
+                        "surface-container-highest": "#353534",
+                        "inverse-primary": "#126c39",
+                        "secondary-container": "#af8d11",
+                        "surface-container": "#201f1f",
+                        "on-primary-fixed-variant": "#005228",
+                        "primary-container": "#006432",
+                        "surface-bright": "#393939",
+                        "error-container": "#93000a",
+                        "on-tertiary-container": "#cdceb6",
+                        "on-tertiary": "#303221",
+                        "surface-variant": "#353534",
+                        "outline": "#899388",
+                        "on-secondary-fixed": "#241a00",
+                        "on-secondary": "#3c2f00",
+                        "on-secondary-container": "#342800",
+                        "text-dim": "#A0A090",
+                        "tertiary": "#c8c8b0",
+                        "on-surface": "#e5e2e1",
+                        "on-primary-container": "#8ade9f",
+                        "secondary-fixed": "#ffe088",
+                        "surface-container-lowest": "#0e0e0e",
+                        "tertiary-fixed": "#e4e4cc",
+                        "error": "#ffb4ab",
+                        "primary": "#85d99a",
+                        "primary-fixed-dim": "#85d99a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "md": "24px",
+                        "margin-desktop": "120px",
+                        "gutter": "20px",
+                        "xs": "4px",
+                        "xl": "80px",
+                        "base": "8px",
+                        "lg": "48px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "translation-text": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "quran-display": ["Noto Serif Arabic"],
+                        "headline-lg": ["Noto Serif Arabic"],
+                        "quran-display-mobile": ["Noto Serif Arabic"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "translation-text": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "quran-display": ["40px", { "lineHeight": "72px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "quran-display-mobile": ["32px", { "lineHeight": "56px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, .font-quran, .font-headline-lg { font-family: 'Noto Serif Arabic', serif; }
+        
+        /* Subtle Glow Effects */
+        .glow-effect {
+            box-shadow: 0 0 40px rgba(0, 100, 50, 0.15);
+        }
+        .border-glow {
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- TopNavBar from JSON -->
+<nav class="w-full top-0 left-0 z-50 bg-background/80 backdrop-blur-md sticky border-b border-surface-container-high transition-all duration-300">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-base max-w-7xl mx-auto">
+<!-- Brand -->
+<a class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight md:font-headline-lg md:text-headline-lg" href="index.html">
+                Tarteel
+            </a>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center space-x-md space-x-reverse">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md px-sm py-xs" href="quran.html">Quran</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md px-sm py-xs" href="prayer.html">Prayer Times</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md px-sm py-xs" href="adhkar.html">Adhkar</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md px-sm py-xs" href="index.html">About</a>
+</div>
+<!-- Trailing Action -->
+<a class="bg-primary-container text-on-primary rounded-full px-md py-sm font-label-sm text-label-sm active:scale-95 transition-transform hover:bg-surface-tint" href="dashboard.html">
+                Enter App
+            </a>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center py-xl px-margin-mobile md:px-margin-desktop space-y-xl">
+<!-- Hero Section -->
+<section class="w-full max-w-4xl text-center flex flex-col items-center space-y-lg relative">
+<div class="absolute inset-0 bg-primary-container opacity-5 blur-[100px] rounded-full pointer-events-none w-full h-full"></div>
+<div class="relative z-10 w-32 h-32 md:w-48 md:h-48 rounded-xl overflow-hidden glow-effect border-glow mb-md">
+<img alt="Tarteel App Icon" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLu1KKLYLLVYsKqpCOFbv6dJ305oj8ISK2eIf5Pw7qh_I3OeSApQ2OEQxjLbAbATpckWVq7x8ZLcfmOF4obQXA9-3r4tckxkRGLZYnf7-MHz9aGIzJ2HBu9f8D9v9e5ljJuJRNu4ihgAwwYotxR_PuhdvxVukmRaaLrgWGhWHlkkjgRNbvTnZSsUaGd7o0auLHcXvZ93bYJb5L2gnVyQ59cXnQ2xdOV17RNtlZUkYgi6re4WRvpMZ5i-Zg"/>
+</div>
+<h1 class="font-quran-display-mobile text-quran-display-mobile md:font-quran-display md:text-quran-display text-on-surface">
+                ترتيل: <span class="text-secondary">رفيقك في رحلة الروح</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                تطبيق إسلامي متكامل يجمع بين المصحف، الأذكار، مواقيت الصلاة والسنن النبوية في مكان واحد وبكل سهولة.
+            </p>
+<a class="mt-lg inline-flex items-center justify-center bg-primary-container text-on-primary rounded-full px-xl py-md font-headline-lg-mobile text-headline-lg-mobile hover:bg-surface-tint transition-colors shadow-[0_0_20px_rgba(0,100,50,0.3)]" href="dashboard.html">
+                دخول إلى الموقع
+                <span aria-hidden="true" class="material-symbols-outlined mr-sm">arrow_back</span>
+</a>
+</section>
+<!-- Features Grid (Bento Style) -->
+<section class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Feature 1: Quran -->
+<a class="bg-surface-container rounded-2xl p-lg flex flex-col space-y-md border border-surface-container-high hover:border-secondary/30 transition-colors group relative overflow-hidden block" href="quran.html">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full blur-2xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-secondary mb-sm z-10">
+<span aria-hidden="true" class="material-symbols-outlined text-[28px]">menu_book</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface z-10">المصحف الشريف</h3>
+<p class="font-body-md text-body-md text-on-surface-variant z-10">
+                    قراءة القرآن الكريم بخط فاخر وواضح، مع تصميم يريح العين ويساعد على التركيز.
+                </p>
+</a>
+<!-- Feature 2: Prayer Times -->
+<a class="bg-surface-container rounded-2xl p-lg flex flex-col space-y-md border border-surface-container-high hover:border-secondary/30 transition-colors group relative overflow-hidden block" href="prayer.html">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-bl-full blur-2xl group-hover:bg-secondary/10 transition-colors"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary mb-sm z-10">
+<span aria-hidden="true" class="material-symbols-outlined text-[28px]">schedule</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface z-10">مواقيت الصلاة</h3>
+<p class="font-body-md text-body-md text-on-surface-variant z-10">
+                    تنبيهات دقيقة لمواقيت الصلاة واتجاه القبلة أينما كنت.
+                </p>
+</a>
+<!-- Feature 3: Adhkar -->
+<a class="bg-surface-container rounded-2xl p-lg flex flex-col space-y-md border border-surface-container-high hover:border-secondary/30 transition-colors group relative overflow-hidden block" href="adhkar.html">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full blur-2xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-secondary mb-sm z-10">
+<span aria-hidden="true" class="material-symbols-outlined text-[28px]">spa</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface z-10">الأذكار والسنن</h3>
+<p class="font-body-md text-body-md text-on-surface-variant z-10">
+                    أذكار الصباح والمساء وأهم السنن اليومية لترافقك في يومك.
+                </p>
+</a>
+</section>
+<!-- Sharing Section -->
+<section class="w-full max-w-2xl bg-surface-container-low border border-surface-container-high rounded-3xl p-lg text-center flex flex-col items-center space-y-md">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">شارك الأجر مع الأهل والأصدقاء</h3>
+<div class="flex items-center justify-center space-x-md space-x-reverse mt-md w-full">
+<button aria-label="Share on WhatsApp" class="w-14 h-14 rounded-full bg-[#25D366]/10 text-[#25D366] flex items-center justify-center hover:bg-[#25D366]/20 transition-colors border border-[#25D366]/20">
+<span aria-hidden="true" class="material-symbols-outlined">chat</span>
+</button>
+<button aria-label="Share on Telegram" class="w-14 h-14 rounded-full bg-[#0088cc]/10 text-[#0088cc] flex items-center justify-center hover:bg-[#0088cc]/20 transition-colors border border-[#0088cc]/20">
+<span aria-hidden="true" class="material-symbols-outlined">send</span>
+</button>
+<div class="flex-grow flex items-center border border-surface-container-high rounded-full overflow-hidden bg-surface-container px-sm">
+<input class="bg-transparent text-on-surface-variant font-body-md text-body-md border-none focus:ring-0 w-full flex-grow px-sm py-sm text-left dir-ltr" readonly="" type="text" value="https://tarteel.app"/>
+<button aria-label="Copy Link" class="text-secondary hover:text-secondary-fixed transition-colors p-sm flex items-center">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px] ml-xs">content_copy</span>
+<span class="font-label-sm text-label-sm hidden md:inline">نسخ الرابط</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer from JSON -->
+<footer class="w-full bottom-0 bg-surface-container-lowest border-t border-surface-container-high mt-xl">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-lg space-y-sm md:space-y-0 max-w-7xl mx-auto">
+<div class="font-label-sm text-label-sm text-on-surface-variant opacity-80 hover:opacity-100 transition-opacity">
+                © 2024 Tarteel. All rights reserved. Made with Ihsan.
+            </div>
+<div class="flex items-center space-x-md space-x-reverse">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary opacity-80 hover:opacity-100 transition-opacity" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary opacity-80 hover:opacity-100 transition-opacity" href="#">Contact Us</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary opacity-80 hover:opacity-100 transition-opacity" href="#">Share Link</a>
+</div>
+</div>
+</footer>
+</body></html>
